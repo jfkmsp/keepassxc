@@ -30,6 +30,7 @@ private slots:
     void testOPVault();
     void testBitwarden();
     void testBitwardenEncrypted();
+    void testProtonPass();
 };
 
 #endif /* TEST_IMPORTS_H */
